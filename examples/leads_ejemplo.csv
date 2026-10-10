@@ -1,0 +1,3 @@
+empresa,busqueda_origen,ciudad,web,telefono,direccion,email,tipo_email,fuente_email,origen_dato,estado_uso_comercial,nota_legal
+Empresa Ejemplo S.L.,consultora recursos humanos Madrid,Madrid,https://www.ejemplo.com,910 000 000,Calle Ficticia 1 28000 Madrid,info@ejemplo.com,corporativo_generico,https://www.ejemplo.com/contacto,Datos ficticios de ejemplo,pendiente_revision_humana,No enviar campañas masivas sin revision legal previa
+Empresa Ejemplo S.L.,consultora recursos humanos Madrid,Madrid,https://www.ejemplo.com,910 000 000,Calle Ficticia 1 28000 Madrid,contacto@ejemplo.com,corporativo_posible,https://www.ejemplo.com/contacto,Datos ficticios de ejemplo,pendiente_revision_humana,No enviar campañas masivas sin revision legal previa
