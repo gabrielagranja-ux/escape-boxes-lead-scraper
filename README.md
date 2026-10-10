@@ -164,20 +164,22 @@ leads_escape_boxes_madrid.csv
 leads_escape_boxes_madrid.xlsx
 ```
 
+Estos archivos no se suben al repositorio (están en `.gitignore`) porque pueden contener datos de contacto reales. En `examples/leads_ejemplo.csv` hay una muestra ficticia del formato de salida.
+
 ---
 
 # 📂 Estructura del Proyecto
 
 ```text
-scraper_escape_boxes/
+escape-boxes-lead-scraper/
 │
 ├── scraper_maps.py
 ├── README.md
 ├── requirements.txt
 ├── .gitignore
 │
-├── leads_escape_boxes_madrid.csv
-└── leads_escape_boxes_madrid.xlsx
+└── examples/
+    └── leads_ejemplo.csv
 ```
 
 ---
@@ -187,7 +189,7 @@ scraper_escape_boxes/
 Clonar repositorio:
 
 ```bash
-git clone https://github.com/gabrielagranja-ux/escape-boxes-lead-scraper.git
+git clone https://github.com/gabrielagranja/escape-boxes-lead-scraper.git
 ```
 
 Entrar en la carpeta:
@@ -207,7 +209,7 @@ Activar entorno:
 ### Windows
 
 ```bash
-source .venv/Scripts/activate
+.venv\Scripts\activate
 ```
 
 ### Linux / Mac
